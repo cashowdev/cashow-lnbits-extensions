@@ -21,15 +21,15 @@
     {
       "id": "tpos",
       "name": "TPoS (Cashow)",
-      "version": "1.7.3-cashow.5",
+      "version": "1.7.3-cashow.6",
       "repo": "https://github.com/cashowdev/tpos",
       "short_description": "Cashow fork van de shareable PoS terminal",
       "min_lnbits_version": "1.7.0",
-      "icon": "https://raw.githubusercontent.com/cashowdev/tpos/v1.7.3-cashow.5/static/image/tpos.png",
-      "details_link": "https://raw.githubusercontent.com/cashowdev/tpos/v1.7.3-cashow.5/config.json",
-      "html_url": "https://github.com/cashowdev/tpos/releases/tag/v1.7.3-cashow.5",
-      "archive": "https://github.com/cashowdev/tpos/archive/refs/tags/v1.7.3-cashow.5.zip",
-      "hash": "859fc335985be2298a0ec9e02028b1262c6f53b8801d2d1803798eebcb785e73",
+      "icon": "https://raw.githubusercontent.com/cashowdev/tpos/v1.7.3-cashow.6/static/image/tpos.png",
+      "details_link": "https://raw.githubusercontent.com/cashowdev/tpos/v1.7.3-cashow.6/config.json",
+      "html_url": "https://github.com/cashowdev/tpos/releases/tag/v1.7.3-cashow.6",
+      "archive": "https://github.com/cashowdev/tpos/archive/refs/tags/v1.7.3-cashow.6.zip",
+      "hash": "6f2fc0c2e4ed5959ce99b3fa17fe68badee1fc3bd7eb1b0eef7ea13bd16ca15c",
       "info_notification": "Cashow fork op TPoS 1.7.3 - vereist LNbits 1.7 en een fiat wallet voor cash en kaart. Neem eerst een back-up van de database."
     },
     {
