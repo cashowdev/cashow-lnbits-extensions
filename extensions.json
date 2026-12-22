@@ -45,6 +45,20 @@
       "archive": "https://github.com/cashowdev/boltcards/archive/refs/tags/v1.1.1-cashow.2.zip",
       "hash": "b39d6c76d61099b050f42db0dd7763b4f154973a937a4bb5380586a48e071324",
       "info_notification": "Cashow fork - toont beschikbaar saldo in euro bij onvoldoende saldo."
+    },
+    {
+      "id": "boltcards",
+      "name": "Bolt Cards (Cashow)",
+      "version": "1.2.1-cashow.1",
+      "repo": "https://github.com/cashowdev/boltcards",
+      "short_description": "Cashow fork van Bolt Cards (self custody, one time LNURLw)",
+      "min_lnbits_version": "1.7.0",
+      "icon": "https://raw.githubusercontent.com/cashowdev/boltcards/v1.2.1-cashow.1/static/image/boltcard.png",
+      "details_link": "https://raw.githubusercontent.com/cashowdev/boltcards/v1.2.1-cashow.1/config.json",
+      "html_url": "https://github.com/cashowdev/boltcards/releases/tag/v1.2.1-cashow.1",
+      "archive": "https://github.com/cashowdev/boltcards/archive/refs/tags/v1.2.1-cashow.1.zip",
+      "hash": "c5bbf7798f8fe1df7bdf35d94e9f97feedbfe09f73d8cdb051aea7f48d14cc1f",
+      "info_notification": "Cashow fork op Bolt Cards 1.2.1 - vereist LNbits 1.7. Toont beschikbaar saldo in euro bij onvoldoende saldo. Neem eerst een back-up van de database."
     }
   ],
   "repos": []
